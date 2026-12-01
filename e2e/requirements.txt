@@ -1,5 +1,5 @@
 # Keep playwright in step with the runner image tag in e2e/Dockerfile.
-playwright==1.65.2
+playwright==1.65.3
 psycopg[binary]==3.3.9
 pytest==9.2.0
 pytest-playwright==0.10.0
