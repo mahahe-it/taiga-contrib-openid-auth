@@ -1,4 +1,4 @@
-ARG NODE_VERSION=26.13.1-alpine
+ARG NODE_VERSION=26.14.0-alpine
 ARG TAIGA_FRONT_VERSION=6.10.3
 
 # The plugin's dist/ (CoffeeScript/Pug through gulp), never committed
